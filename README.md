@@ -7,7 +7,7 @@
 - [Receipt to refund · 2 min](https://mikr13.github.io/second-thoughts/) follows a $129 pair of headphones from a screenshot to a credit on the card. The orders are fictional. Gmail, tracking and payment updates are simulated.
 - [Box on a Fly.io Sprite · 1 min](https://mikr13.github.io/second-thoughts/box/) shows how a delivery confirmation changes the return deadline for a $240 camera. [Jump to the connector scan](https://mikr13.github.io/second-thoughts/box/#chapter-7) to see the private Sprite read the six synthetic documents through the Box connector.
 
-Both recordings play without signing in. The Sprite stays private. [Run the sample orders locally](#local-development) to try the app without any accounts.
+Both recordings are public. The Sprite stays private. If your network blocks GitHub Pages, download the MP4s directly from GitHub — [receipt to refund](https://raw.githubusercontent.com/mikr13/second-thoughts/gh-pages/demo.mp4) or [the Box scan](https://raw.githubusercontent.com/mikr13/second-thoughts/gh-pages/box/demo.mp4). [Run the sample orders locally](#local-development) to try the app without any accounts.
 
 ## Try the purchase tracker
 
