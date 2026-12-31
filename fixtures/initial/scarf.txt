@@ -1,0 +1,5 @@
+Receipt | Lark | L-102
+Item: Scarf
+Paid: USD 35.00
+Purchased: 2026-12-10
+Sale: final

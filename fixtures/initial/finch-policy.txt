@@ -1,0 +1,2 @@
+Policy | Finch
+Request within 14 calendar days after delivery, starting at day zero.

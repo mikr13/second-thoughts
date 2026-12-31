@@ -1,0 +1,9 @@
+Walmart
+Thanks for shopping with us!
+Order number
+2000123-12345678
+Order date: 2026-12-14
+Item: Dutch oven
+Price: $115.99
+Delivered on December 19, 2026 at 2:03 PM
+Returnable until Jan 17, 2027

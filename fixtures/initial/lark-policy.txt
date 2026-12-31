@@ -1,0 +1,4 @@
+Policy | Lark
+Request within 14 calendar days after purchase, starting at day zero.
+Holiday override: purchases from 2026-12-01 through 2026-12-31 may be returned through 2027-01-05.
+Final sale items are excluded, including during holidays.

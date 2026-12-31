@@ -1,0 +1,53 @@
+{
+  "name": "second-thoughts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "tsc --noEmit",
+    "demo": "node src/demo.ts",
+    "start": "node src/http.ts",
+    "e2e": "playwright test",
+    "extract": "node scripts/extract.ts",
+    "build": "vite build",
+    "dev": "vite dev",
+    "verify": "npm run build && npm run check && npm test && npm run e2e",
+    "replay": "node scripts/replay.ts",
+    "bundle": "sh scripts/package.sh",
+    "prebuild": "node scripts/receipt-assets.ts",
+    "predev": "node scripts/receipt-assets.ts",
+    "gmail:connect": "node scripts/gmail-connect.ts",
+    "sync": "node scripts/sync.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.172.1",
+    "@tanstack/react-start": "^1.170.3",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.97.0",
+    "motion": "^15.0.4",
+    "pdfjs-dist": "^6.5.438",
+    "radix-ui": "^1.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "tesseract.js": "^7.0.0"
+  }
+}

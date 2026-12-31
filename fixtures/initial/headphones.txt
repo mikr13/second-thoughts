@@ -1,0 +1,5 @@
+Receipt | Lark | L-101
+Item: Headphones
+Paid: USD 129.00
+Purchased: 2026-12-01
+Sale: standard

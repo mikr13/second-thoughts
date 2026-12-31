@@ -1,0 +1,5 @@
+Receipt | Finch | F-201
+Item: Camera
+Paid: USD 240.00
+Purchased: 2026-12-08
+Sale: standard

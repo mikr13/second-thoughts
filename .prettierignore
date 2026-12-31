@@ -1,0 +1,8 @@
+src/routeTree.gen.ts
+src/components/animate-ui
+src/hooks
+src/lib
+.data
+dist
+review
+public/readers/

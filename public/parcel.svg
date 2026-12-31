@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460 270">
+  <defs>
+    <path id="spark" d="M0-16Q1-2 13 0Q1 2 0 16Q-2 2-13 0Q-2-2 0-16"/>
+    <g id="wheel">
+      <ellipse cx="8" cy="1" rx="25" ry="28" fill="#0b2820"/>
+      <ellipse rx="24" ry="28" fill="#162f2a"/>
+      <ellipse rx="14" ry="16" fill="#efdfaa"/>
+      <ellipse cx="2" cy="1" rx="7" ry="9" fill="#817965"/>
+      <path d="M-19 5Q-22-14-8-20" fill="none" stroke="#365042" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <linearGradient id="ochre" x2=".2" y2="1">
+      <stop stop-color="#ffca6a"/><stop offset="1" stop-color="#f19446"/>
+    </linearGradient>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ff7655"/><stop offset="1" stop-color="#eb4338"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".2" y2="1">
+      <stop stop-color="#a7d0c3"/><stop offset="1" stop-color="#659d93"/>
+    </linearGradient>
+  </defs>
+  <ellipse fill="#082b21" opacity=".44" cx="226" cy="227" rx="148" ry="12"/>
+  <g fill="#ffdb85">
+    <use xlink:href="#spark" transform="translate(61 126) scale(.9)"/>
+    <use xlink:href="#spark" transform="translate(410 70) scale(.7)"/>
+    <use xlink:href="#spark" transform="translate(158 44) scale(.55)"/>
+    <use xlink:href="#spark" transform="translate(396 205) scale(.7)"/>
+    <circle cx="363" cy="32" r="2.5"/><circle cx="141" cy="230" r="2"/>
+    <circle cx="44" cy="181" r="2"/><circle cx="196" cy="27" r="2.5"/>
+    <circle cx="430" cy="115" r="2"/><circle cx="375" cy="243" r="2.5"/>
+  </g>
+  <path d="M81 102Q144 44 186 63M307 49C423-1 393 124 342 121" fill="none" stroke="#dce2b2" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7"/>
+  <g transform="translate(84 57) rotate(-13)">
+    <path fill="url(#paint)" d="M-24 0a24 24 0 0 1 48 0q0 15-24 43Q-24 15-24 0Z"/>
+    <circle r="10" fill="#ffedc3"/>
+  </g>
+  <g transform="rotate(-4 220 162)">
+    <g fill="none" stroke="#d7eba6" stroke-linecap="round" stroke-width="4">
+      <path d="M365 151h55M358 166h36M351 181h22"/>
+    </g>
+    <!-- Parcel and packing tape -->
+    <path d="M205 194h160l-25 16H173" fill="#0e3025"/>
+    <path fill="#c57537" d="m180 65 44 12v114l-44-14Z"/>
+    <path fill="#ffe59d" d="m180 65 144-3 43 11-143 4Z"/>
+    <path fill="url(#ochre)" d="m224 77 143-4v118l-143 4Z"/>
+    <path fill="#fff0bc" d="m235 64 30-1 43 12-29 1Z"/>
+    <path fill="#ffdd91" d="m279 76 29-1v32l-5-4-5 5-5-5-5 5-5-5-4 4Z"/>
+    <g fill="#ba662e">
+      <path d="M241 177v-14h-5l8-10 8 10h-5v14Zm19 0v-14h-5l8-10 8 10h-5v14ZM236 180h35v3h-35Z"/>
+    </g>
+    <g transform="translate(305 122) rotate(5)">
+      <rect width="48" height="49" fill="#fff6da" rx="3"/>
+      <path d="M8 9h32M8 16h20M8 23h11m7 0h13" stroke="#889887" stroke-linecap="round" stroke-width="3"/>
+      <path d="M8 32v10m4-10v10m5-10v10m6-10v10m4-10v10m3-10v10m5-10v10m5-10v10" stroke="#466552" stroke-width="2"/>
+    </g>
+    <!-- Cab, windows and trim -->
+    <path d="m88 195 21-26 94 7 8 22-27 12H90Z" fill="#3f3529"/>
+    <path d="M79 152q0-9 10-12l20-7 19-38q4-8 14-8h55q13 0 13 13v93H78Z" fill="url(#paint)"/>
+    <path d="M79 152q0-9 10-12l20-7 19-38q4-8 14-8h35q-12 1-17 10l-17 39-25 10q-8 3-8 12v35H78Z" fill="#ff8865"/>
+    <path d="m116 133 18-34q2-4 6-4h16l-18 38Z" fill="url(#glass)"/>
+    <path d="m149 133 16-34q2-4 7-4h21q6 0 6 6v32Z" fill="url(#glass)"/>
+    <path d="M170 101l8 19m-1-19 4 10M137 101l-10 20" stroke="#d8e9d9" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="181" y="141" width="16" height="5" rx="2" fill="#9c3929"/>
+    <rect x="75" y="181" width="46" height="15" rx="4" fill="#fff1c8"/>
+    <rect x="120" y="181" width="13" height="15" rx="3" fill="#cbb989"/>
+    <rect x="84" y="157" width="21" height="11" rx="4" fill="#ffeb8e"/>
+    <path d="M135 193a32 32 0 0 1 65 0" fill="#9c3929"/>
+    <use xlink:href="#wheel" transform="translate(167 198)"/>
+    <use xlink:href="#wheel" transform="translate(317 197)"/>
+  </g>
+  <g fill="#fff3c5">
+    <use xlink:href="#spark" transform="translate(238 125) scale(.58)"/>
+    <use xlink:href="#spark" transform="translate(253 108) scale(.36)"/>
+    <use xlink:href="#spark" transform="translate(209 231) scale(.4)"/>
+  </g>
+</svg>
